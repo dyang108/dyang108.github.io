@@ -8,8 +8,9 @@
 # Site settings
 title: Derick Yang
 logo: /assets/img/derick-logo.png
-email: your-email@domain.com
-description: > # this means to ignore newlines until "baseurl:"
+email: derickwyang@gmail.com
+url: "https://dyang108.github.io"
+description: Derick Yang is a staff engineer in Berlin working on maps and geospatial data. Writing and projects on AI, machine learning, and transportation.
 baseurl: "" # the subpath of your site, e.g. /blog
 permalink: /:categories/:year/:month/:day/:title
 collections:
@@ -27,11 +28,16 @@ defaults:
       type: "products"
     values:
       layout: "product"
-gems:
-  - jekyll-feed
-  - jekyll-seo-tag
+plugins:
   - jekyll-sitemap
 exclude:
+  - "bin"
+  - "assets/js/vendor"
+  - "assets/js/bootstrap.min.js"
+  - "assets/js/photopage.js"
+  - "assets/css/bootstrap.min.css"
+  - "assets/css/font-awesome.min.css"
+  - "npm-debug.log"
   - "Gemfile"
   - "Gemfile.lock"
   - "README.md"

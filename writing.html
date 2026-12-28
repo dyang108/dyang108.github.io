@@ -1,0 +1,18 @@
+---
+layout: default
+title: Writing
+permalink: /writing/
+---
+<h1>Writing</h1>
+<nav class="links" aria-label="Topics">
+  <a href="/code/">Code</a>
+  <a href="/economics/">Economics</a>
+  <a href="/china/">China</a>
+</nav>
+<ul class="entries">
+  {% for post in site.posts %}
+    {% if post.category == 'code' or post.category == 'economics' or post.category == 'china' %}
+      {% include entry.html %}
+    {% endif %}
+  {% endfor %}
+</ul>

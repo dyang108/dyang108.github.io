@@ -1,10 +1,10 @@
 ---
 layout: default
 ---
-<article id="all-content" class="search-results" itemscope itemtype="http://schema.org/BlogPosting">
-	<ul id="search_results"></ul>
-    	{{ content }}
-	<script src="/assets/js/vendor/lunr.min.js"></script>
-	<script src="/assets/js/vendor/jquery.min.js"></script>
-	<script src="/assets/js/search.js"></script>
-</article>
+<h1>Search</h1>
+{% include search.html %}
+<p role="status" id="results-count"></p>
+<ul id="results" class="entries">
+  {% for post in site.posts %}{% include entry.html %}{% endfor %}
+</ul>
+<script src="/assets/js/search.js" defer></script>
