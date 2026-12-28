@@ -1,6 +1,6 @@
 # Derick Yang
 
-[derickyang.com](https://derickyang.com/) forwards to [dyang108.github.io](https://dyang108.github.io/). GitHub Pages builds the root of `master` with its hosted Jekyll environment.
+[derickyang.com](https://derickyang.com/) is served directly by GitHub Pages using the custom domain in `CNAME`. GitHub Pages builds the root of `master` with its hosted Jekyll environment.
 
 ## Local preview
 

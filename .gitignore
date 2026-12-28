@@ -5,6 +5,5 @@ _site
 .jekyll-metadata
 math
 _drafts
-CNAME
 assets/hidden
 **/*.icloud
