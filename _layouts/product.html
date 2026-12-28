@@ -1,15 +1,20 @@
 ---
 layout: default
 ---
-<h1>{{ page.title | escape }}</h1>
-{% if page.slug == 'projects' %}
-  {% include projects.html %}
-  <h2>Earlier projects</h2>
-{% elsif page.slug == 'photos' %}
-  <p>Not necessarily good photos, just some photos.</p>
-{% else %}
-  <a href="/writing/">← All writing</a>
-{% endif %}
-<ul class="entries">
-  {% for post in site.categories[page.slug] %}{% include entry.html %}{% endfor %}
-</ul>
+<header class="post-header">
+  <h1 itemprop="name headline"><div style="color: #{{ page.color }};">{{ page.title }}</div>
+  </h1>
+</header>
+<div class="return product-desc">
+  <a href="{{ site.baseurl }}/"><i class="fa fa-chevron-circle-left" aria-hidden="true"></i> Return to main</a>
+</div>
+<div class="post-content" itemprop="articleBody">
+  <div class="col-md-4 col-sm-6 post">
+    <hr>
+    <div class="subscribe">
+      <h3 class="white">Subscribe to posts on {{ page.title }}</h3>
+      <a class="btn btn-default" href="/feed.xml">Subscribe via RSS</a>
+    </div>
+  </div>
+  {{ content | markdownify }}
+</div>

@@ -1,5 +1,20 @@
 ---
 title: Photos
 slug: photos
+desc: f1c40f
 secret: true
 ---
+<hr>
+<p>Not necessarily good photos, just some photos.</p>
+<div id="photo-container">
+{% for post in site.categories.photos %}
+  <div class="img-outer-cont col-sm-{{ forloop.index0 | modulo: 2 | times: 4 | plus: 4 }}">
+    <a href="{{ post.url }}">
+      <div class="img-cont">
+        <img class="img-lineup" src="{{ post.photolink | escape }}" alt="{{ post.title | escape }}">
+        <div class="caption-container"><p class="img-caption">{{ post.title }} <span class="label label-default">{{ post.date | date: "%B %-d, %Y" }}</span></p></div>
+      </div>
+    </a>
+  </div>
+{% endfor %}
+</div>
