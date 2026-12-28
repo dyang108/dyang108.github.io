@@ -1,4 +1,9 @@
 source 'https://rubygems.org'
 
-gem 'scss_lint', '~> 0.43.2'
-gem 'github-pages'
+gem 'jekyll', '~> 4.4'
+gem 'jekyll-sitemap', '~> 1.4'
+gem 'webrick', '~> 1.9'
+
+gem 'bigdecimal'
+gem 'csv'
+gem 'base64'

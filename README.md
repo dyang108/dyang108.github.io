@@ -1,21 +1,18 @@
-# Derick Yang Jekyll site
+# Derick Yang
 
-## Check out my site [here](http://dyang108.github.io)
+[derickyang.com](https://derickyang.com/) forwards to [dyang108.github.io](https://dyang108.github.io/). GitHub Pages builds the root of `master` with its hosted Jekyll environment.
 
-## Getting started
+## Local preview
 
-#### This is for actually running it (probably only for me)
+Use Ruby 3.4 and Bundler. Run these commands from the repository root.
 
-Ensure that ruby, rubygems, and bundler are installed.
-
-```
+```sh
 bundle install
+bundle exec jekyll serve
 ```
 
-Make sure you are using the latest version of the github-pages gem, because that's what they're using on the live version.
+Open http://localhost:4000. Run `bundle exec jekyll build` to generate the static site in `_site/`.
 
-To start the app locally:
-```
-bundle exec jekyll serve -w
-```
-Then visit: <http://localhost:4000/>.
+## Editing
+
+The introduction lives in `index.html`, shared project descriptions in `_includes/projects.html`, and articles in `_posts`. Keep published dates and slugs stable because they determine the URLs. Search uses the JSON index generated from the posts at build time.

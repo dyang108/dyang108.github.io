@@ -32,11 +32,6 @@ plugins:
   - jekyll-sitemap
 exclude:
   - "bin"
-  - "assets/js/vendor"
-  - "assets/js/bootstrap.min.js"
-  - "assets/js/photopage.js"
-  - "assets/css/bootstrap.min.css"
-  - "assets/css/font-awesome.min.css"
   - "npm-debug.log"
   - "Gemfile"
   - "Gemfile.lock"
